@@ -48,20 +48,6 @@
 
 </div>
 
-<br/>
-
-## 📊 GitHub stats
-
-<div align="center">
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=shivada&theme=tokyonight&hide_border=true" alt="streak stats" />
-
-</div>
-
-<br/>
-
 ## 🌐 Find me here
 
 <div align="center">
